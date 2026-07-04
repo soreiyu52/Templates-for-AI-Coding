@@ -32,6 +32,7 @@ Determine which category the problem falls into:
 | **UI / settings** | VS Code UI changed, can't find a button | Ask for screenshot, check latest docs with web search |
 | **Agent behavior** | Agent not responding, stuck in a loop, wrong output | Suggest stopping, clearing context, or switching models |
 | **External API** | OAuth errors, credential issues | Check `credentials.json` exists in the credential directory defined in [PROJECT.md](../../PROJECT.md), verify the API is enabled |
+| **Destructive command / lost work** | Accidental `git reset --hard`, force-push, `rm -rf`, `tauri init --force`, deleted branch | Follow the recovery procedures in [destructive-command-safety](../instructions/destructive-command-safety.instructions.md) |
 
 ### 3. If the UI or Instructions Don't Match Reality
 

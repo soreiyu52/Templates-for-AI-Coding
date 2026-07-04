@@ -10,6 +10,7 @@
 - **チェックリスト運用** — 複数ステップの作業は `checklist-<task>.md` で進捗管理する。詳細: [checklist-workflow](./.github/instructions/checklist-workflow.instructions.md)
 - **TDD** — `src/` 配下のコードは Red-Green-Refactor で開発する。テストなしのプロダクションコードは書かない。詳細: [tdd-workflow](./.github/instructions/tdd-workflow.instructions.md)
 - **シークレット保護** — 認証情報はワークスペース外(PROJECT.md 定義のディレクトリ)に保存。値の表示・読み込み・ハードコード禁止。詳細: [security](./.github/instructions/security.instructions.md)
+- **破壊的コマンドの事前確認・事後復旧** — `git reset --hard` / `rm -rf` だけでなく `tauri init --force` のような他ツールの force 上書き系コマンドも含め、実行前に必ずユーザーに確認し、実行後に問題が起きた場合は reflog 等で復旧を試みる。詳細: [destructive-command-safety](./.github/instructions/destructive-command-safety.instructions.md)
 
 ## 標準コマンド
 
